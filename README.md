@@ -51,6 +51,31 @@ VirtualBox, pfSense CE 2.9.2, Kali Linux (test PC), Wireshark
 | Wireshark `esp` | Encrypted packets with SPIs, no readable ICMP | screenshots/Wireshark_2.png |
 | Wireshark `isakmp` | IKE keepalive messages on UDP 500 | screenshots/isakmp.png |
 
+## Evidence
+
+### Tunnel configuration
+![HQ-FW VPN tunnel](screenshots/hq-fw-vpn-tunnel.png)
+![BR-FW VPN tunnel](screenshots/br-fw-vpn-tunnel.png)
+
+### Tunnel established
+![IPsec established](screenshots/ipsec-established.png)
+![IPsec status with traffic counters](screenshots/ipsec-status-bytes.png)
+
+### Connectivity test
+![Ping through VPN](screenshots/ping-through-vpn.png)
+
+### Encrypted traffic in Wireshark
+![ESP packets](screenshots/wireshark-esp.png)
+![ESP packet detail](screenshots/wireshark-esp-packet.png)
+![ISAKMP keepalives](screenshots/wireshark-isakmp.png)
+
+### Firewall rules
+![HQ-FW IPsec rule](screenshots/hq-fw-ipsec-rule.png)
+![BR-FW IPsec rule](screenshots/br-fw-ipsec-rule.png)
+
+### Troubleshooting
+![Ping failed before IPsec rule](screenshots/troubleshooting-ping-fail.png)
+
 ## Troubleshooting Log
 | Problem | Cause | Fix |
 |---|---|---|
