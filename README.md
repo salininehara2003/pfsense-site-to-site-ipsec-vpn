@@ -12,7 +12,7 @@ VirtualBox, pfSense CE 2.9.2, Kali Linux (test PC), Wireshark
 [Kali / HQ-PC] -- HQ-LAN -- [HQ-FW] ==== IPsec (IKEv2) ==== [BR-FW] -- BR-LAN
  192.168.10.50              WAN 198.51.100.1   WAN-LINK   WAN 198.51.100.2   192.168.20.0/24
 
-(Add your draw.io diagram image here)
+![Network topology](screenshots/topology.png)
 
 ## IP Addressing
 | Device | Interface | Address |
